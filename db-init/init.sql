@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS documents (
+ id UUID PRIMARY KEY,
+ title TEXT NOT NULL,
+ content TEXT NOT NULL,
+ version INTEGER DEFAULT 0
+);
